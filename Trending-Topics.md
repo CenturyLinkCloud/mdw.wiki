@@ -16,6 +16,7 @@
   - [Wiki Page](Embedded DB)
 
 ###Spring Integration
+  - [Dynamic Spring Assets](Dynamic Spring Assets)
 
 ###MDW 6
 
