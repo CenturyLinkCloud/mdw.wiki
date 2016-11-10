@@ -1,5 +1,5 @@
- - ### VCS Assets with Git
- - ### REST Microservices Architecture
+### - VCS Assets with Git
+### - REST Microservices Architecture
 ## -  Automated Testing
 ## -  Embedded DB
 ## -  Spring Integration
