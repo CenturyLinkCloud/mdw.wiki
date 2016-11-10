@@ -23,6 +23,8 @@
   - [Major Enhancements](http://ne1itcprhas51.corp.intranet/mdw/mdw/issues?scope=all&milestone_title=6.0.01)
 
 ###Dashboard and Reporting
+  - [HTML5 Charts](http://www.chartjs.org/)
+  - [Monitoring Configuration](Monitoring Configuration)
 
 ###@RegisteredServices
   - [Annotations](http://lxdenvmtc143.dev.qintra.com:8989/mdw/javadoc/com/centurylink/mdw/annotations/RegisteredService.html)
