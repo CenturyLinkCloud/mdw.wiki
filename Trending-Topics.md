@@ -19,6 +19,8 @@
   - [Dynamic Spring Assets](Dynamic Spring Assets)
 
 ###MDW 6
+  - [Doc Store](Doc Store)
+  - [Major Enhancements](http://ne1itcprhas51.corp.intranet/mdw/mdw/issues?scope=all&milestone_title=6.0.01)
 
 ###Dashboard and Reporting
 
