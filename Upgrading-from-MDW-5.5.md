@@ -15,7 +15,7 @@ A key advantage of MDW 6 is the option to use a special-purpose document store i
  - To indicate development mode, previously you set the system property `-DruntimeEnv=dev` in your Tomcat startup config.  For MDW 6
    this system property changes to `-Dmdw.runtime.env=dev`
  - Web access is now controlled by access.yaml.  As a starting point you can copy this from here:
-   [blob/master/mdw/config/access.yaml](blob/master/mdw/config/access.yaml).  
+   [/master/mdw/config/access.yaml](../blob/master/mdw/config/access.yaml).  
    Then remove `mdw.dev.user` from your mdw.properties and instead set devUser in access.yaml.
    
 ## 4. Designer
