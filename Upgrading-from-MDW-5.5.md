@@ -18,6 +18,9 @@ A key advantage of MDW 6 is the option to use a special-purpose document store i
    [/master/mdw/config/access.yaml](../blob/master/mdw/config/access.yaml).  
    Then remove `mdw.dev.user` from your mdw.properties and instead set devUser in access.yaml.
    
-## 4. Designer
+## 4. Custom Web
+ - JSF customization is no longer supported in MDW 6.  Custom web assets under mdw-hub should use the HTML5/AngularJS extensibility techniques.  If your MDW 5.5 project includes mdw-admin package customization, this package should be renamed to mdw-hub to take effect in MDW 6.
+ 
+## 5. Designer
  - For full MDW 6 support in Designer, upgrade to the latest published version (currently 8.9.9).
  
