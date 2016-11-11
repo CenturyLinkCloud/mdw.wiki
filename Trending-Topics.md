@@ -31,4 +31,5 @@
   - [Interface](http://lxdenvmtc143.dev.qintra.com:8989/mdw/javadoc/com/centurylink/mdw/common/service/RegisteredService.html)
 
 ###Cloud and PaaS
+  - [Cloud Foundry Cookbook](http://cshare.ad.qintra.com/sites/MDW/Developer%20Resources/Tutorials/MdwCloudFoundryCookbook.html)
 
