@@ -3,7 +3,7 @@
   - [Asset Persistence](http://lxdenvmtc143.dev.qintra.com:8989/mdw/doc/assetPersistence.html)
 
 ### REST Microservices Architecture
-  - [Services Cookbook](http://cshare.ad.qintra.com/sites/MDW/Developer%20Resources/Tutorials/ServicesCookbook.html)
+  - [Services Cookbook](http://centurylinkcloud.github.io/mdw/guides/MicroservicesCookbook)
   - [Swagger API Docs](http://lxdenvmtc143.dev.qintra.com:8989/mdw-admin/#/services)
 
 ### Automated Testing
