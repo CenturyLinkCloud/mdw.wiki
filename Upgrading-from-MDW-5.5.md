@@ -29,3 +29,29 @@ A key advantage of MDW 6 is the option to use a special-purpose document store i
 ## 6. Designer
  - For full MDW 6 support in Designer, upgrade to the latest published version (currently 8.9.9).
  
+## 7. Transitioning to VCS Asset Persistence
+ - Any MDW application upgrading to Release 5.5 can take advantage of VCS asset persistence.  Beyond the steps outlined in the MDW 5.5 Upgrade Guide, the following additional steps are required.
+ - Designer:
+   - Export your latest workflow packages to XML (Right-click in Process Explorer > Export > Workflow Package). 
+   - In your workflow project edit the file `.settings/com.centurylink.mdw.plugin.xml` to include the  `repository` element:
+   ```xml 
+     <mdw-workflow> 
+	 ...
+	   <repository provider="Git"/>
+     </mdw-workflow>
+   ```
+    - Close all open processes/assets, and click the Refresh toolbar button in Process Explorer (or just restart Eclipse).
+    - When you expand your project in Process Explorer, you'll notice your workflow packages no longer appear.  This is because Designer wants
+  to load them from the file system rather than the database.  Import the MDW base and hub packages, and then the package XML files you exported in step 1.
+    - Commit and push your project contents to your Git repository.
+  
+ - Server:
+   - Add the following to your MDW properties:
+   ```xml
+  mdw.asset.location=c:/workspaces/dons/mdwdemo/src/main/workflow
+  mdw.git.local.path=c:/workspaces/dons/mdwdemo
+  mdw.git.remote.url=http://&lt;githost&gt;/mdwdemo.git
+  mdw.git.branch=master
+  ```
+   - Run your server in the usual way.
+   - For Dev Integration environments on Linux, execute the [MDW Install Utility](http://centurylinkcloud.github.io/mdw/docs/help/GitImporter.html) MDW Install Utility to pull your assets from Git into `mdw.git.location`.
