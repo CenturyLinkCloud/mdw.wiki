@@ -47,11 +47,11 @@ A key advantage of MDW 6 is the option to use a special-purpose document store i
   
  - Server:
    - Add the following to your MDW properties:
-   ```xml
-  mdw.asset.location=c:/workspaces/dons/mdwdemo/src/main/workflow
-  mdw.git.local.path=c:/workspaces/dons/mdwdemo
-  mdw.git.remote.url=http://&lt;githost&gt;/mdwdemo.git
-  mdw.git.branch=master
-  ```
+   ```
+   mdw.asset.location=c:/workspaces/dons/mdwdemo/src/main/workflow
+   mdw.git.local.path=c:/workspaces/dons/mdwdemo
+   mdw.git.remote.url=http://&lt;githost&gt;/mdwdemo.git
+   mdw.git.branch=master
+   ```
    - Run your server in the usual way.
    - For Dev Integration environments on Linux, execute the [MDW Install Utility](http://centurylinkcloud.github.io/mdw/docs/help/GitImporter.html) MDW Install Utility to pull your assets from Git into `mdw.git.location`.
