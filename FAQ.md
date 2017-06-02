@@ -1,6 +1,6 @@
 ### FAQ Related to MDW Core Developer Setup 
 
-1.	General Error :
+1.General Error :
 The other folder is not visible in the mdw folder .
 
 Solution :
@@ -8,7 +8,7 @@ Solution :
 * refresh the project once. 
 * Expand the mdw project, click View Menu then Show All Tasks
 
-2.	General Error :
+2.General Error :
 Server view not available in eclipse 
 
 Solution :
@@ -22,7 +22,7 @@ Here are the steps
 * Check JST Server Adapters and JST Server Adapters Extentions
 * Click on install.
 
-3.	General Error :
+3.General Error :
 While installing the mdw designer plugin :
 error :
 “cannot complete the install because one or more required items not found” .
@@ -31,7 +31,7 @@ Solution :
 
 use eclipse version Neon.2 Release (4.6.2). Any higher version of the eclipse other than this won’t work .
 
-4.	Error while building :
+4.Error while building :
 Gradle does not find tools.jar while building the project .
 
 Solution :
@@ -41,7 +41,7 @@ Solution :
 * Set the java home path there 
  
 
-5.	Error while building :
+5.Error while building :
 mdw-hub:buildDist'grunt' is not recognized as an internal or external command,operable program or batch file.
 
 Solution :
@@ -52,7 +52,7 @@ Solution :
 
 
 
-6.	Error while Tom cat server setup :
+6.Error while Tom cat server setup :
 Error : 8080 port already in use
 
 Solution :
@@ -64,7 +64,7 @@ Run the below command in the command prompt . this is to find the process using 
 
 Example  TaskKill.exe /2244
 
-7.	Error while Tom cat server setup :
+7.Error while Tom cat server setup :
 While accessing the localhost 
 Error : 404 page not found error  . The tomcat homepage itself is not visible 
 
@@ -77,7 +77,7 @@ Solution :
 * In the Server locations tab , select "Use Tomcat location".
 * Save the configurations and restart the Server.
 
-8.	Error while Tom cat server setup :
+8.Error while Tom cat server setup :
 No Java compiler available
 
 Solution :
