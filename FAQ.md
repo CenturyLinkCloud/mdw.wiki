@@ -15,8 +15,7 @@ Solution :
 
 If the server view is not at all present in the list of views in eclipse . 
 Try to install JST Server Adapters and JST Server Adapters Extentions. 
-Here are the steps :
-•	Help -> Install New Software
+Here are the steps :+1: •	Help -> Install New Software
 •	Choose "Neon - http://download.eclipse.org/releases/neon" site
 •	Expand "Web, XML, and Java EE Development"
 •	Check JST Server Adapters and JST Server Adapters Extentions
