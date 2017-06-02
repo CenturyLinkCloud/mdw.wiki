@@ -5,8 +5,8 @@ The other folder is not visible in the mdw folder .
 
 Solution :
 
-•	refresh the project once. 
-•	Expand the mdw project, click View Menu then Show All Tasks
+*refresh the project once. 
+*Expand the mdw project, click View Menu then Show All Tasks
 
 2.	General Error :
 Server view not available in eclipse 
