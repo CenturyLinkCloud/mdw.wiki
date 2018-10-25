@@ -28,6 +28,8 @@ A key advantage of MDW 6 is the option to use a special-purpose document store i
  
 ## 6. Designer
  - Designer is deprecated in favor of [MDW Studio](https://centurylinkcloud.github.io/mdw/docs/guides/mdw-studio/).  If your project contains old-style assets, you should use Designer one last time to upgrade to mdw6-style assets as described below.
+ - MDW 6 uses package.yaml meta files instead of the old package.json.  After converting any old-style assets as described below, use the [MDW CLI](http://centurylinkcloud.github.io/mdw/docs/getting-started/cli/) to convert package.json files: `mdw convert --packages`.
+ - Create a project.yaml file in the root of your workflow project.
  
 ## 7. Transitioning to VCS Asset Persistence
  - Any MDW application upgrading to Release 5.5 can take advantage of VCS asset persistence.  Beyond the steps outlined in the MDW 5.5 Upgrade Guide, the following additional steps are required.
