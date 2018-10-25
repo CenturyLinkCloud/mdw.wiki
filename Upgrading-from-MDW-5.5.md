@@ -27,7 +27,7 @@ A key advantage of MDW 6 is the option to use a special-purpose document store i
  - JSF customization is no longer supported in MDW 6.  Custom web assets under mdw-hub should use the HTML5/ReactJS extensibility techniques.  If your MDW 5.5 project includes mdw-admin package customization, this package should be renamed to mdw-hub to take effect in MDW 6.
  
 ## 6. Designer
- - For full MDW 6 support in Designer, upgrade to the latest published version (currently 8.9.9).
+ - Designer is deprecated in favor of [MDW Studio](https://centurylinkcloud.github.io/mdw/docs/guides/mdw-studio/).  If your project contains old-style assets, you should use Designer one last time to upgrade to mdw6-style assets as described below.
  
 ## 7. Transitioning to VCS Asset Persistence
  - Any MDW application upgrading to Release 5.5 can take advantage of VCS asset persistence.  Beyond the steps outlined in the MDW 5.5 Upgrade Guide, the following additional steps are required.
